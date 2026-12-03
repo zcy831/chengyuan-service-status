@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 114,
-    "timeDay": 124,
-    "timeWeek": 87,
+    "timeDay": 82,
+    "timeWeek": 90,
     "timeMonth": 85,
     "timeYear": 115,
     "dailyMinutesDown": {
@@ -37,13 +37,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 222,
-    "timeDay": 215,
-    "timeWeek": 180,
-    "timeMonth": 161,
+    "timeDay": 285,
+    "timeWeek": 210,
+    "timeMonth": 170,
     "timeYear": 224,
-    "dailyMinutesDown": {
-      "2025-12-03": 17
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Hacker News",
@@ -56,10 +54,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 293,
-    "timeDay": 281,
-    "timeWeek": 260,
-    "timeMonth": 247,
+    "time": 294,
+    "timeDay": 250,
+    "timeWeek": 246,
+    "timeMonth": 251,
     "timeYear": 290,
     "dailyMinutesDown": {}
   },
@@ -92,11 +90,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2455,
-    "timeDay": 2157,
-    "timeWeek": 2018,
-    "timeMonth": 2475,
-    "timeYear": 2465,
+    "time": 2454,
+    "timeDay": 1715,
+    "timeWeek": 1920,
+    "timeMonth": 2476,
+    "timeYear": 2464,
     "dailyMinutesDown": {}
   }
 ]
